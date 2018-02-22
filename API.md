@@ -1,4 +1,4 @@
-## Viz(src, options={ format="svg", engine="dot", scale, images=[{ path, width, height }], totalMemory=16777216 })
+## Viz(src[, options])
 
 - `src` `<string>` The graph to render in the [DOT language](http://www.graphviz.org/content/dot-language).
 - `options` `<Object>`
