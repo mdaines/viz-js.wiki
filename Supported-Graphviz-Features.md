@@ -1,4 +1,4 @@
-These engines are supported:
+## Engines
 
 - circo
 - dot
@@ -7,7 +7,7 @@ These engines are supported:
 - osage
 - twopi
 
-These formats are supported:
+## Output Formats
 
 - svg
 - xdot
