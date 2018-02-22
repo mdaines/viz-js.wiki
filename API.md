@@ -1,4 +1,4 @@
-## Rendering SVG XML
+## Rendering a graph
 
 This code snippet covers most use cases of Viz.js:
 
