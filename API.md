@@ -1,11 +1,3 @@
-## Rendering a graph
-
-This code snippet covers most use cases of Viz.js:
-
-    var svg = Viz("digraph { a -> b; }");
-
-The result `svg` is a SVG XML string and can be inserted into the document.
-
 ## Viz(src, options={ format="svg", engine="dot", scale, images=[{ path, width, height }], totalMemory=16777216 })
 
 - `src` `<string>` The graph to render in the [DOT language](http://www.graphviz.org/content/dot-language).
