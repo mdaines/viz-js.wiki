@@ -1,4 +1,5 @@
 # Viz.js
 
-* [[API Documentation|API]]
-* [[Supported Graphviz features]]
+* [[API]]
+* [[PNG Output]]
+* [[Supported Graphviz Features]]
