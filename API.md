@@ -26,7 +26,11 @@ Two additional `options` keys are provided for working with images and files:
 
 For example, here's how to indicate to Graphviz that there is a 400x300 image called "test.png":
 
-    result = Viz("digraph { a[image=\"test.png\"]; }", { images: [ { href: "test.png", width: "400px", height: "300px" } ] });
+    result = Viz("digraph { a[image=\"test.png\"]; }", {
+      images: [
+        { href: "test.png", width: "400px", height: "300px" }
+      ]
+    });
 
 ### `totalMemory` Option
 
