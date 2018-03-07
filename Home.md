@@ -3,3 +3,4 @@
 * [[API]]
 * [[PNG Output]]
 * [[Supported Graphviz Features]]
+* [[Caveats]]
