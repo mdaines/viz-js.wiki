@@ -18,7 +18,7 @@ If the `Module` and `render` options are given, they must be the `Module` and `r
 
 If not options are given, one of the rendering script files must be included in the current context. (Usually by including one of them using a `<script>` tag after the `viz.js` file.)
 
-See [[2.0.0 Usage]] for more information.
+See [[Usage]] for more information.
 
 ## viz.renderString(src[, options])
 
