@@ -100,7 +100,7 @@ If the graph is invalid, or if Graphviz encounters an error, an error will be th
 
 ### `images` and `files` options
 
-These options can be used to indicate the dimensions of an image to Graphviz, or to make data available to Graphviz that would normally be accessible via the filesystem.
+These options can be used to indicate the dimensions of an image to Graphviz, or to make data available to Graphviz that would normally be accessible via the filesystem. These options use [Emscripten's in-memory filesystem](http://kripken.github.io/emscripten-site/docs/api_reference/Filesystem-API.html#filesystem-api-memfs).
 
 For example, here's how to indicate to Graphviz that there is a 400px x 300px image called "test.png":
 
