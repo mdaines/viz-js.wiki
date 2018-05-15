@@ -94,7 +94,7 @@ If the graph is invalid, or if Graphviz encounters an error, an error will be th
 
 * `engine` `<string>` The layout engine. May be one of: `"circo"`, `"dot"`, `"fdp"`, `"neato"`, `"osage"`, `"twopi"`.
 * `format` `<string>` The desired output format. May be one of: `"svg"`, `"dot"`, `"xdot"`, `"plain"`, `"plain-ext"`, `"ps"`, `"ps2"`, `"json"`, `"json0"`.
-* `yInvert` `<boolean>` Invert the y coordinate in output. This is equivalent to specifying `-y` when invoking Graphviz from the command-line.
+* `yInvert` `<boolean>` Invert the y coordinate in generic output formats (dot, xdot, plain, plain-ext). This is equivalent to specifying `-y` when invoking Graphviz from the command-line.
 * `images` `<Object[]>` Image dimensions to use when rendering nodes with `image` attributes.
 * `files` `<Object[]>` Files to make available to Graphviz using Emscripten's in-memory filesystem.
 
