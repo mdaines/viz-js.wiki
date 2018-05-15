@@ -21,4 +21,4 @@
 
 # Command-Line Flags
 
-- -y (Invert y coordinate in output) → `yInvert` option
+- **-y** Use the `yInvert` [[render option|API#render-options]] to invert the y coordinate in generic output formats (dot, xdot, plain, plain-ext). 
