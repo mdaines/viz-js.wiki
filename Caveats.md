@@ -23,7 +23,7 @@ function handleInput(src) {
 
 ## Graphviz Errors Always Reject
 
-In some cases, the Graphviz `dot` program will produce both output and an error message. For example, Graphviz can drop an edge, printing an error message and returning a error status code, but still write an output file. However, the promises returned from Viz.js will always reject if there is an error during rendering.
+In some cases, the Graphviz `dot` program will produce both output and an error message. For example, Graphviz can drop an edge and print an error message but still write an output file. However, the promises returned from Viz.js will always reject if there is an error during rendering. See [#123](https://github.com/mdaines/viz.js/issues/123).
 
 ## Fonts
 
