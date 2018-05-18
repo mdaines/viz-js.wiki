@@ -21,6 +21,10 @@ function handleInput(src) {
 }
 ```
 
+## Graphviz Errors Always Reject
+
+In some cases, the Graphviz `dot` program will produce both output and an error message. For example, Graphviz can drop an edge, printing an error message and returning a error status code, but still write an output file. However, the promises returned from Viz.js will always reject if there is an error during rendering.
+
 ## Fonts
 
 When used in Viz.js, Graphviz only knows about font metrics for Courier, Times, Helvetica, and Arial, even though it will include other font names in its output if they are specified. When another font name is specified, Graphviz will fall back to using the metrics for Times. This can result in a label being drawn outside of its node.
