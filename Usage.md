@@ -7,12 +7,20 @@ Have a look at [viz-examples](https://github.com/mdaines/viz-examples) for examp
 ## As a Web Worker
 
 ```js
-let viz = new Viz({ workerURL: 'path/to/full.render.js' });
+const workerURL = 'path/to/full.render.js';
+let viz = new Viz({ workerURL });
 
 viz.renderSVGElement('digraph { a -> b }')
-.then(function(element) {
-  document.body.appendChild(element);
-});
+  .then(function(element) {
+    document.body.appendChild(element);
+  })
+  .catch(error => {
+    // Create a new Viz instance (@see Caveats page for more info)
+    viz = new Viz({ workerURL });
+
+    // Possibly display the error
+    console.error(error);
+  });
 ```
 
 In this case, the `workerURL` option is the URL of one of the rendering script files included with the distribution. Requests to render graphs are passed to a Web Worker, and return promises that resolve when the worker finishes laying out and rendering the graph. Viz.js takes care of converting the SVG XML to a SVG element ready to be inserted into the document.
@@ -32,6 +40,13 @@ The ".render.js" suffix allows you indicate that a bundler such as Webpack or Ro
   viz.renderSVGElement('digraph { a -> b }')
   .then(function(element) {
     document.body.appendChild(element);
+  })
+  .catch(error => {
+    // Create a new Viz instance (@see Caveats page for more info)
+    viz = new Viz();
+
+    // Possibly display the error
+    console.error(error);
   });
 </script>
 ```
@@ -47,9 +62,16 @@ const { Module, render } = require('viz.js/full.render.js');
 let viz = new Viz({ Module, render });
 
 viz.renderString('digraph { a -> b }')
-.then(result => {
-  console.log(result);
-});
+  .then(result => {
+    console.log(result);
+  })
+  .catch(error => {
+    // Create a new Viz instance (@see Caveats page for more info)
+    viz = new Viz({ Module, render });
+
+    // Possibly display the error
+    console.error(error);
+  });
 ```
 
 In this case, the `Module` and `render` functions exported from the render script file are used. The Viz.js instance will still return promises, but they will resolve immediately.
