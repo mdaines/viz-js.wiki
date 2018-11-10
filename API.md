@@ -97,6 +97,7 @@ If the graph is invalid, or if Graphviz encounters an error, an error will be th
 * `yInvert` `<boolean>` Invert the y coordinate in generic output formats (dot, xdot, plain, plain-ext). This is equivalent to specifying `-y` when invoking Graphviz from the command-line.
 * `images` `<Object[]>` Image dimensions to use when rendering nodes with `image` attributes.
 * `files` `<Object[]>` Files to make available to Graphviz using Emscripten's in-memory filesystem.
+* `nop` `<number>` "No layout" mode for the neato engine. This is equivalent to specifying the `-n` option when invoking Graphviz from the command-line.
 
 ### `images` and `files` options
 
