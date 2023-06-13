@@ -23,4 +23,4 @@
 
 | Flag | Usage |
 | --- |--- |
-| -y | `yInvert` [[render option\|API#render-options]] |
+| -y | `yInvert` [[render option\|API (2.x)#render-options]] |
