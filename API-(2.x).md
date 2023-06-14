@@ -16,7 +16,7 @@ If the `worker` option is given, its value must be a Worker instance constructed
 
 If the `Module` and `render` options are given, they must be the `Module` and `render` bindings exported by either of the rendering script files.
 
-If not options are given, one of the rendering script files must be included in the current context. (Usually by including one of them using a `<script>` tag after the `viz.js` file.)
+If no options are given, one of the rendering script files must be included in the current context. (Usually by including one of them using a `<script>` tag after the `viz.js` file.)
 
 See [[Usage (2.x)]] for more information.
 
