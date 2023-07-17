@@ -1,3 +1,5 @@
+This page describes the API for the most recent release of Viz.js.
+
 # Module: `@viz-js/viz` (3.1.0)
 
 ## `instance()`
