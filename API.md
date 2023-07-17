@@ -1,4 +1,4 @@
-# Module: `@viz-js/viz`
+# Module: `@viz-js/viz` (3.1.0)
 
 ## `instance()`
 
