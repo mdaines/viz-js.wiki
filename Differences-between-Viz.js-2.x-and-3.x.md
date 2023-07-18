@@ -3,7 +3,7 @@ See the [v3.0.0 release notes](https://github.com/mdaines/viz-js/releases) for a
 The main differences between the two versions are:
 
 - No separate "render script file". The Emscripten module is bundled with the Viz.js wrapper code in the same file.
-- Use the `instance()` function instead of `new Viz()`. This returns a promise that resolves to an instance. Because Viz.js 3.x uses WebAssembly, it needs to call `WebAssembly.instantiate` at some point, which returns a promise.
+- Usage of an `instance()` function instead of `new Viz()`. This returns a promise that resolves to an instance of the `Viz` class. Because Viz.js 3.x uses WebAssembly, it needs to call `WebAssembly.instantiate` at some point, which returns a promise.
 - The `render` methods return results synchronously instead of returning promises.
 
 ## Usage comparison
