@@ -12,6 +12,6 @@
 
 **1.x** (`viz.js` on NPM)
 
-[[API (1.x)]]
-[[Caveats (1.x)]]
-[[PNG Output (1.x)]]
+- [[API (1.x)]]
+- [[Caveats (1.x)]]
+- [[PNG Output (1.x)]]
