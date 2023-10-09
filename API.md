@@ -1,1 +1,0 @@
-- [Viz.js 3.2.0 API](https://github.com/mdaines/viz-js/blob/viz-release-3.2.0/packages/viz/README.md#API)
