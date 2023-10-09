@@ -1,6 +1,5 @@
 **3.x**
 
-- [[API]]
 - [[Differences between Viz.js 2.x and 3.x]]
 
 **2.x**
