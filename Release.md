@@ -19,7 +19,7 @@ Note the version for later steps.
 
 ## Verify that locked dependencies didn't change
 
-Only the `packages/viz` version should change.
+Only the `packages/viz` version should change. Dependencies should be updated separately from the release commit.
 
 ```
 git diff package-lock.json
