@@ -48,7 +48,9 @@ git commit -m "Release @viz-js/viz X.Y.Z"
 
 ## Push release branch
 
+```
 git push --set-upstream origin HEAD
+```
 
 ## Create a PR for the release branch and merge it to the default branch
 
