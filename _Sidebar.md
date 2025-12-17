@@ -1,7 +1,6 @@
 **3.x**
 
 - [[Differences between Viz.js 2.x and 3.x]]
-- [[Release]]
 
 **2.x**
 
