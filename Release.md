@@ -1,7 +1,5 @@
 This page documents the process of releasing the @viz-js/viz package. The commands are meant to be run on a local checkout of the repository.
 
-I plan to change this at some point to use a workflow triggered by creating a release tag.
-
 ## Checkout default branch
 
 ```
