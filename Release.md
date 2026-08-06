@@ -78,7 +78,7 @@ Create a PR and merge these changes to the default branch.
 
 ```
 git switch -c viz-prepare-dev-X-Y-Z
-git add packages/viz/package.json packages/viz/CHANGELOG.md
+git add package-lock.json packages/viz/package.json packages/viz/CHANGELOG.md
 git commit -m "Prepare for development"
 ```
 
