@@ -58,4 +58,22 @@ git push --set-upstream origin HEAD
 
 Verify that the workflow will use the release commit.
 
+## Prepare for development work on this version
+
+Add the "dev" label to the package version. In `packages/viz/package.json`, where `X.Y.Z` is the version that was just released:
+
+```
+"version": "X.Y.Z-dev"
+```
+
+Add the "Unreleased" header to the changelog.
+
+```
+git switch -c viz-prepare-dev-X-Y-Z
+git add packages/viz/package.json packages/viz/CHANGELOG.md
+git commit -m "Prepare for development"
+```
+
+## Update packages that depend on this package to the just-released version
+
 ## If the API documentation changed, publish the website
