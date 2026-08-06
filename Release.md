@@ -68,6 +68,14 @@ Add the "dev" label to the package version. In `packages/viz/package.json`, wher
 
 Add the "Unreleased" header to the changelog.
 
+Run `npm install` at the project root.
+
+```
+npm install
+```
+
+Create a PR and merge these changes to the default branch.
+
 ```
 git switch -c viz-prepare-dev-X-Y-Z
 git add packages/viz/package.json packages/viz/CHANGELOG.md
