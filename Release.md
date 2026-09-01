@@ -58,9 +58,11 @@ git push --set-upstream origin HEAD
 
 Verify that the workflow will use the release commit.
 
-## Prepare for development work on this version
+## Prepare for development work on the next version
 
-Add the "dev" label to the package version. In `packages/viz/package.json`, where `X.Y.Z` is the version that was just released:
+Set the version to be the next minor version, plus the "dev" label.
+
+In `packages/viz/package.json`, where `X.Y.Z` is the next minor version:
 
 ```
 "version": "X.Y.Z-dev"
