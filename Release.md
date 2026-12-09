@@ -7,10 +7,16 @@ git switch v3
 git pull
 ```
 
+## Change to the viz package directory
+
+```
+cd packages/viz
+```
+
 ## Bump package version
 
 ```
-npm version minor --workspace packages/viz
+npm version minor
 ```
 
 Note the version for later steps.
@@ -42,7 +48,7 @@ git switch -c viz-prepare-release-X-Y-Z
 Where `X.Y.Z` is the version:
 
 ```
-git add package-lock.json packages/viz/package.json packages/viz/CHANGELOG.md
+git add package-lock.json package.json CHANGELOG.md
 git commit -m "Release @viz-js/viz X.Y.Z"
 ```
 
@@ -70,7 +76,7 @@ In `packages/viz/package.json`, where `X.Y.Z` is the next minor version:
 
 Add the "Unreleased" header to the changelog.
 
-Run `npm install` at the project root.
+Run `npm install`.
 
 ```
 npm install
@@ -80,7 +86,7 @@ Create a PR and merge these changes to the default branch.
 
 ```
 git switch -c viz-prepare-dev-X-Y-Z
-git add package-lock.json packages/viz/package.json packages/viz/CHANGELOG.md
+git add package-lock.json package.json CHANGELOG.md
 git commit -m "Prepare for development"
 ```
 
